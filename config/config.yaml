@@ -1,0 +1,371 @@
+api:
+  deepseek:
+    base_url: https://api.deepseek.com/v1
+    api_key: your-api-key-here
+    model: deepseek-chat
+    max_rpm: 600
+    max_tpm: 1000000
+    max_output_tokens: 8192
+    timeout: 300.0
+    no_json_mode: false
+    extra_body: {}
+    thinker: false
+    request_delay: 0.0
+    daily_token_limit: 0
+  openrouter-deepseek-v3.2:
+    base_url: https://openrouter.ai/api/v1
+    api_key: your-api-key-here
+    model: deepseek/deepseek-v3.2
+    max_rpm: 60
+    max_tpm: 1000000
+    max_output_tokens: 8192
+    timeout: 300.0
+    no_json_mode: false
+    extra_body:
+      provider:
+        order:
+        - deepseek
+        - novita/fp8
+        allow_fallbacks: false
+    thinker: false
+    request_delay: 0.0
+    daily_token_limit: 0
+  ollama:
+    base_url: http://localhost:11434/v1
+    api_key: ollama
+    model: qwen2.5:14b
+    max_rpm: 60
+    max_tpm: 1000000
+    max_output_tokens: 8192
+    timeout: 300.0
+    no_json_mode: false
+    extra_body: {}
+    thinker: false
+    request_delay: 0.0
+    daily_token_limit: 0
+  local_llama:
+    base_url: http://127.0.0.1:8080/v1
+    api_key: ''
+    model: auto
+    max_rpm: 240
+    max_tpm: 1000000
+    max_output_tokens: 8192
+    timeout: 300.0
+    no_json_mode: false
+    extra_body: {}
+    thinker: false
+    request_delay: 0.0
+    daily_token_limit: 0
+  nim-step-flash:
+    base_url: https://integrate.api.nvidia.com/v1
+    api_key: your-api-key-here
+    model: stepfun-ai/step-3.5-flash
+    max_rpm: 38
+    max_tpm: 1000000
+    max_output_tokens: 131072
+    timeout: 300.0
+    no_json_mode: true
+    extra_body: {}
+    thinker: true
+    request_delay: 2.0
+    daily_token_limit: 0
+  gemini-flash-lite:
+    base_url: https://generativelanguage.googleapis.com/v1beta/openai/
+    api_key: your-api-key-here
+    model: gemini-3.1-flash-lite-preview
+    max_rpm: 12
+    max_tpm: 220000
+    max_output_tokens: 65536
+    timeout: 300.0
+    no_json_mode: true
+    no_frequency_penalty: true
+    extra_body:
+      reasoning_effort: high
+    thinker: true
+    request_delay: 0.0
+    daily_token_limit: 0
+  openrouter-hunter-alpha:
+    base_url: https://openrouter.ai/api/v1
+    api_key: your-api-key-here
+    model: openrouter/hunter-alpha
+    max_rpm: 60
+    max_tpm: 1000000
+    max_output_tokens: 32768
+    timeout: 300.0
+    no_json_mode: true
+    extra_body: {}
+    thinker: true
+    request_delay: 0.0
+    daily_token_limit: 0
+  openrouter-step-flash:
+    base_url: https://openrouter.ai/api/v1
+    api_key: your-api-key-here
+    model: stepfun/step-3.5-flash
+    max_rpm: 18
+    max_tpm: 1000000
+    max_output_tokens: 131072
+    timeout: 300.0
+    no_json_mode: true
+    extra_body: {}
+    thinker: true
+    request_delay: 0.0
+    daily_token_limit: 0
+  nim-kimi-k2:
+    base_url: https://integrate.api.nvidia.com/v1
+    api_key: your-api-key-here
+    model: moonshotai/kimi-k2-instruct-0905
+    max_rpm: 40
+    max_tpm: 1000000
+    max_output_tokens: 16384
+    timeout: 300.0
+    no_json_mode: false
+    extra_body:
+      chat_template_kwargs:
+        thinking: false
+    thinker: false
+    request_delay: 2.0
+    daily_token_limit: 0
+  nim-kimi-k2-thinking:
+    base_url: https://integrate.api.nvidia.com/v1
+    api_key: your-api-key-here
+    model: moonshotai/kimi-k2-thinking
+    max_rpm: 40
+    max_tpm: 1000000
+    max_output_tokens: 32768
+    timeout: 600.0
+    no_json_mode: true
+    extra_body:
+      chat_template_kwargs:
+        thinking: true
+    thinker: true
+    request_delay: 2.0
+    daily_token_limit: 0
+  nim-deepseek-v3.1:
+    base_url: https://integrate.api.nvidia.com/v1
+    api_key: your-api-key-here
+    model: deepseek-ai/deepseek-v3.1
+    max_rpm: 40
+    max_tpm: 1000000
+    max_output_tokens: 8192
+    timeout: 300.0
+    no_json_mode: false
+    extra_body:
+      chat_template_kwargs:
+        thinking: false
+    thinker: false
+    request_delay: 2.0
+    daily_token_limit: 0
+  nim-deepseek-v3:
+    base_url: https://integrate.api.nvidia.com/v1
+    api_key: your-api-key-here
+    model: deepseek-ai/deepseek-v3-0324
+    max_rpm: 40
+    max_tpm: 1000000
+    max_output_tokens: 8192
+    timeout: 300.0
+    no_json_mode: false
+    extra_body:
+      chat_template_kwargs:
+        thinking: false
+    thinker: false
+    request_delay: 2.0
+    daily_token_limit: 0
+  nim-deepseek-v3.2:
+    base_url: https://integrate.api.nvidia.com/v1
+    api_key: your-api-key-here
+    model: deepseek-ai/deepseek-v3.2
+    max_rpm: 30
+    max_tpm: 1000000
+    max_output_tokens: 131072
+    timeout: 900.0
+    no_json_mode: false
+    extra_body:
+      chat_template_kwargs:
+        thinking: true
+    thinker: true
+    request_delay: 2.0
+    daily_token_limit: 0
+    temperature: 1.0
+  nim-deepseek-v3.2-nothink:
+    base_url: https://integrate.api.nvidia.com/v1
+    api_key: your-api-key-here
+    model: deepseek-ai/deepseek-v3.2
+    max_rpm: 30
+    max_tpm: 1000000
+    max_output_tokens: 131072
+    timeout: 600.0
+    no_json_mode: true
+    extra_body:
+      chat_template_kwargs:
+        thinking: false
+    thinker: false
+    request_delay: 2.0
+    daily_token_limit: 0
+  nim-deepseek-v3.2-thinking:
+    base_url: https://integrate.api.nvidia.com/v1
+    api_key: your-api-key-here
+    model: deepseek-ai/deepseek-v3.2
+    max_rpm: 30
+    max_tpm: 1000000
+    max_output_tokens: 8192
+    timeout: 300.0
+    no_json_mode: true
+    no_frequency_penalty: false
+    extra_body:
+      chat_template_kwargs:
+        thinking: true
+    thinker: true
+    request_delay: 0.0
+    daily_token_limit: 0
+  nim-qwen:
+    base_url: https://integrate.api.nvidia.com/v1
+    api_key: your-api-key-here
+    model: qwen/qwen3.5-397b-a17b
+    max_rpm: 40
+    max_tpm: 1000000
+    max_output_tokens: 131072
+    timeout: 300.0
+    no_json_mode: true
+    extra_body:
+      chat_template_kwargs:
+        thinking: false
+    thinker: false
+    request_delay: 2.0
+    daily_token_limit: 0
+  longcat-chat:
+    base_url: https://api.longcat.chat/openai/v1
+    api_key: your-api-key-here
+    model: LongCat-Flash-Chat
+    max_rpm: 60
+    max_tpm: 1000000
+    max_output_tokens: 131072
+    timeout: 300.0
+    no_json_mode: true
+    extra_body: {}
+    thinker: false
+    request_delay: 0.0
+    daily_token_limit: 5000000
+  longcat-lite:
+    base_url: https://api.longcat.chat/openai/v1
+    api_key: your-api-key-here
+    model: LongCat-Flash-Lite
+    max_rpm: 60
+    max_tpm: 1000000
+    max_output_tokens: 8192
+    timeout: 300.0
+    no_json_mode: true
+    extra_body: {}
+    thinker: false
+    request_delay: 0.0
+    daily_token_limit: 50000000
+  qwen-flash:
+    base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+    api_key: your-api-key-here
+    model: qwen-flash
+    max_rpm: 60
+    max_tpm: 1000000
+    max_output_tokens: 32768
+    timeout: 600.0
+    no_json_mode: false
+    extra_body:
+      enable_thinking: false
+    thinker: false
+    request_delay: 0.0
+    daily_token_limit: 0
+pipeline:
+  concurrency: 6
+  retry_max: 3
+  retry_delay_seconds: 5.0
+translation:
+  temperature: 1.3
+  extraction_temperature: 0.1
+  max_output_tokens: 8192
+  glossary_token_budget: 800
+  frequency_penalty: 0.0
+  max_source_tokens: 5000
+  chunk_overlap_paragraphs: 3
+  concurrency: 0
+  sequential_chapters: 0
+  parallel_summary_window: 3
+  refine_enabled: false
+  refine_temperature: 0.5
+  cleanup_timeout_seconds: 600.0
+  arc_summary_interval: 25
+  max_context_tokens: 64000
+  pre_summarize: true
+  summary_concurrency: 6
+  summary_max_tokens: 131072
+  examples:
+  - source: 林动深吸一口气，望着远处的山脉，心中涌起一股豪情。他知道，前方的路虽然艰难，但只要坚持不懈，终将抵达巅峰。
+    target: Lin Dong drew a deep breath, gazing at the distant mountain range as a
+      surge of heroic spirit welled up within his heart. He knew the path ahead would
+      be arduous, but as long as he persevered, he would eventually reach the summit.
+    annotation: Uses glossary name 'Lin Dong' exactly. Translates 豪情 (heroic spirit)
+      poetically rather than literally. Maintains the contemplative narrative tone.
+  - source: 元力在他体内疯狂运转，青色光芒自其身体表面弥漫而出，宛如一层薄薄的战甲，将他整个人包裹其中。
+    target: Yuan Power circulated wildly within his body, azure radiance seeping from
+      the surface of his skin like a thin layer of battle armor that enveloped his
+      entire form.
+    annotation: Keeps cultivation term 'Yuan Power' from glossary. Translates the
+      simile (宛如) naturally. Uses vivid English imagery for the power manifestation.
+  - source: '"师兄，这次我们恐怕遇到了麻烦。"一名年轻弟子低声说道，脸上满是担忧之色。'
+    target: '"Senior Brother, I''m afraid we''ve run into trouble this time," a young
+      disciple said in a low voice, his face filled with worry.'
+    annotation: Uses honorific 'Senior Brother' per convention. Dialogue sounds natural
+      in English. Conveys the disciple's respectful, worried tone.
+  routing:
+    default: nim-deepseek-v3.2
+    fallback: nim-deepseek-v3.2
+    extraction_provider: ollama
+    cleanup_provider: ollama
+    refine_provider: ollama
+    context_provider: longcat-lite
+    translation_tiers:
+    - - nim-deepseek-v3.2
+glossary:
+  max_recursion_depth: 3
+  sticky_chapters: 3
+  seed_chapters: 50
+  extraction_concurrency: 5
+  extraction_token_budget: 40000
+  stage1_temperature: 0.2
+  stage2_temperature: 0.6
+  auto_extract: false
+  extraction_mode: single_smart
+  smart_extract_tiers:
+  - - gemini-flash-lite
+  smart_extract_chapters_per_batch: 10
+  refine_tiers:
+  - - gemini-flash-lite
+  summary_tiers:
+  - - gemini-flash-lite
+  stage1_tiers:
+  - - nim-step-flash
+    - openrouter-step-flash
+  stage2_tiers:
+  - - gemini-flash-lite
+  - - openrouter-deepseek-v3.2
+  stage1_providers: []
+  stage2_providers: []
+output:
+  format: markdown
+  directory: ./output
+  filename_pattern: chapter-{number:04d}.md
+  include_front_matter: true
+  include_translation_notes: true
+database:
+  path: ./data/babel.db
+postprocess:
+  mode: manual
+  one_click_enabled: true
+  scan_jobs: 0
+  scan_chunk_size: 128
+  rerun_jobs: 2
+  local_provider_profile: local_llama
+  cleanup_provider: nim-deepseek-v3.2
+  proofread_provider: nim-deepseek-v3.2-nothink
+  local_context_tokens: 10000
+  local_max_output_tokens: 5000
+  local_max_source_tokens: 3000
+  strict_gate: true
+  glossary_enforcement_optional: true

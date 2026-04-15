@@ -1,0 +1,461 @@
+/* Babel Dark Theme — Modern neutral */
+
+/* === Global === */
+
+* {
+    font-family: "Segoe UI", "Helvetica Neue", "Ubuntu", Arial, sans-serif;
+    font-size: 13px;
+}
+
+QMainWindow, QDialog {
+    background-color: @base;
+    color: @text;
+}
+
+QWidget {
+    background-color: @base;
+    color: @text;
+}
+
+/* === Labels === */
+
+QLabel {
+    color: @text;
+    background: transparent;
+}
+
+QLabel[objectName="heading"] {
+    font-size: 15px;
+    font-weight: 600;
+    color: @text;
+}
+
+QLabel[objectName="secondary"] {
+    color: @text_secondary;
+    font-size: 12px;
+}
+
+/* === Buttons === */
+
+QPushButton {
+    background-color: @surface;
+    color: @text;
+    border: 1px solid @border;
+    border-radius: 6px;
+    padding: 6px 16px;
+    min-height: 24px;
+}
+
+QPushButton:hover {
+    background-color: @surface_alt;
+    border-color: @accent;
+}
+
+QPushButton:pressed {
+    background-color: @overlay;
+}
+
+QPushButton:disabled {
+    color: @text_disabled;
+    background-color: @surface;
+    border-color: @border;
+}
+
+QPushButton[objectName="primary"] {
+    background-color: @accent;
+    color: @base;
+    border: none;
+    font-weight: 600;
+}
+
+QPushButton[objectName="primary"]:hover {
+    background-color: @accent_hover;
+}
+
+QPushButton[objectName="danger"] {
+    background-color: @error;
+    color: @base;
+    border: none;
+}
+
+QPushButton[objectName="danger"]:hover {
+    background-color: #e57373;
+}
+
+/* === Input Fields === */
+
+QLineEdit, QSpinBox, QDoubleSpinBox {
+    background-color: @surface;
+    color: @text;
+    border: 1px solid @border;
+    border-radius: 4px;
+    padding: 5px 8px;
+    selection-background-color: @accent;
+    selection-color: @base;
+}
+
+QLineEdit:focus, QSpinBox:focus, QDoubleSpinBox:focus {
+    border-color: @border_focus;
+}
+
+QLineEdit:disabled, QSpinBox:disabled {
+    color: @text_disabled;
+    background-color: @surface_alt;
+}
+
+/* === Text Edit === */
+
+QTextEdit, QPlainTextEdit {
+    background-color: @surface;
+    color: @text;
+    border: 1px solid @border;
+    border-radius: 4px;
+    padding: 4px;
+    selection-background-color: @accent;
+    selection-color: @base;
+}
+
+QTextEdit:focus, QPlainTextEdit:focus {
+    border-color: @border_focus;
+}
+
+QTextEdit[readOnly="true"], QPlainTextEdit[readOnly="true"] {
+    background-color: @surface_alt;
+}
+
+/* === Combo Box === */
+
+QComboBox {
+    background-color: @surface;
+    color: @text;
+    border: 1px solid @border;
+    border-radius: 4px;
+    padding: 5px 8px;
+    min-height: 22px;
+}
+
+QComboBox:hover {
+    border-color: @accent;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 24px;
+}
+
+QComboBox::down-arrow {
+    image: none;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 5px solid @text_secondary;
+    margin-right: 8px;
+}
+
+QComboBox QAbstractItemView {
+    background-color: @surface;
+    color: @text;
+    border: 1px solid @border;
+    selection-background-color: @accent;
+    selection-color: @base;
+    outline: none;
+}
+
+/* === Check Box === */
+
+QCheckBox {
+    spacing: 8px;
+    color: @text;
+}
+
+QCheckBox::indicator {
+    width: 16px;
+    height: 16px;
+    border: 1px solid @border;
+    border-radius: 3px;
+    background-color: @surface;
+}
+
+QCheckBox::indicator:checked {
+    background-color: @accent;
+    border-color: @accent;
+}
+
+QCheckBox::indicator:hover {
+    border-color: @accent;
+}
+
+/* === Table View === */
+
+QTableView, QTableWidget {
+    background-color: @surface;
+    alternate-background-color: @surface_alt;
+    color: @text;
+    border: 1px solid @border;
+    border-radius: 4px;
+    gridline-color: @border;
+    selection-background-color: @accent;
+    selection-color: @base;
+    outline: none;
+}
+
+QTableView::item, QTableWidget::item {
+    padding: 4px 8px;
+    border: none;
+}
+
+QTableView::item:selected, QTableWidget::item:selected {
+    background-color: @accent;
+    color: @base;
+}
+
+QHeaderView::section {
+    background-color: @surface_alt;
+    color: @text_secondary;
+    border: none;
+    border-bottom: 1px solid @border;
+    border-right: 1px solid @border;
+    padding: 6px 8px;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+QHeaderView::section:hover {
+    background-color: @overlay;
+}
+
+/* === List View === */
+
+QListView, QListWidget {
+    background-color: @surface;
+    color: @text;
+    border: 1px solid @border;
+    border-radius: 4px;
+    outline: none;
+}
+
+QListView::item, QListWidget::item {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    margin: 1px 4px;
+}
+
+QListView::item:hover, QListWidget::item:hover {
+    background-color: @surface_alt;
+}
+
+QListView::item:selected, QListWidget::item:selected {
+    background-color: @accent;
+    color: @base;
+}
+
+/* === Tab Widget === */
+
+QTabWidget::pane {
+    background-color: @base;
+    border: 1px solid @border;
+    border-top: none;
+    border-radius: 0 0 4px 4px;
+}
+
+QTabBar::tab {
+    background-color: @surface;
+    color: @text_secondary;
+    border: 1px solid @border;
+    border-bottom: none;
+    padding: 8px 20px;
+    margin-right: 2px;
+    border-radius: 4px 4px 0 0;
+}
+
+QTabBar::tab:hover {
+    background-color: @surface_alt;
+    color: @text;
+}
+
+QTabBar::tab:selected {
+    background-color: @base;
+    color: @accent;
+    border-bottom: 2px solid @accent;
+    font-weight: 600;
+}
+
+/* === Progress Bar === */
+
+QProgressBar {
+    background-color: @surface;
+    border: 1px solid @border;
+    border-radius: 6px;
+    text-align: center;
+    color: @text;
+    min-height: 20px;
+    font-size: 11px;
+}
+
+QProgressBar::chunk {
+    background-color: @accent;
+    border-radius: 5px;
+}
+
+/* === Scroll Bars === */
+
+QScrollBar:vertical {
+    background-color: @base;
+    width: 10px;
+    border: none;
+    margin: 0;
+}
+
+QScrollBar::handle:vertical {
+    background-color: @overlay;
+    border-radius: 5px;
+    min-height: 30px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: @text_secondary;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+QScrollBar:horizontal {
+    background-color: @base;
+    height: 10px;
+    border: none;
+    margin: 0;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: @overlay;
+    border-radius: 5px;
+    min-width: 30px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background-color: @text_secondary;
+}
+
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {
+    width: 0;
+}
+
+/* === Splitter === */
+
+QSplitter::handle {
+    background-color: @border;
+}
+
+QSplitter::handle:vertical {
+    height: 2px;
+}
+
+QSplitter::handle:horizontal {
+    width: 2px;
+}
+
+QSplitter::handle:hover {
+    background-color: @accent;
+}
+
+/* === Tool Tip === */
+
+QToolTip {
+    background-color: @overlay;
+    color: @text;
+    border: 1px solid @border;
+    border-radius: 4px;
+    padding: 4px 8px;
+}
+
+/* === Message Box === */
+
+QMessageBox {
+    background-color: @base;
+}
+
+QMessageBox QLabel {
+    color: @text;
+}
+
+/* === Group Box === */
+
+QGroupBox {
+    border: 1px solid @border;
+    border-radius: 6px;
+    margin-top: 12px;
+    padding-top: 16px;
+    font-weight: 600;
+}
+
+QGroupBox::title {
+    color: @text_secondary;
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    padding: 0 8px;
+    left: 12px;
+}
+
+/* === Menu Bar === */
+
+QMenuBar {
+    background-color: @surface;
+    color: @text;
+    border-bottom: 1px solid @border;
+    padding: 2px;
+}
+
+QMenuBar::item {
+    padding: 4px 12px;
+    border-radius: 4px;
+}
+
+QMenuBar::item:selected {
+    background-color: @surface_alt;
+}
+
+QMenu {
+    background-color: @surface;
+    color: @text;
+    border: 1px solid @border;
+    border-radius: 4px;
+    padding: 4px;
+}
+
+QMenu::item {
+    padding: 6px 24px;
+    border-radius: 4px;
+}
+
+QMenu::item:selected {
+    background-color: @accent;
+    color: @base;
+}
+
+QMenu::separator {
+    height: 1px;
+    background-color: @border;
+    margin: 4px 8px;
+}
+
+/* === Status Bar === */
+
+QStatusBar {
+    background-color: @surface;
+    color: @text_secondary;
+    border-top: 1px solid @border;
+}
+
+/* === Frame (cards) === */
+
+QFrame[objectName="card"] {
+    background-color: @surface;
+    border: 1px solid @border;
+    border-radius: 8px;
+}
+
+QFrame[objectName="card"]:hover {
+    border-color: @accent;
+}

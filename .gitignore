@@ -1,0 +1,40 @@
+# Runtime & data
+output/
+data/
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# IDE & tools
+.vscode/
+.idea/
+.claude/
+.roo/
+.DS_Store
+
+# Secrets
+.env
+.envrc
+Apikeys.txt
+config/config.backup*
+
+# Scraped content
+third_party/
+novel.txt
+novelfull1.txt
+site/
+
+# Node deps
+node_modules/
+
+# Logs
+.playwright-mcp/
+
+# Build artifacts
+*.egg-info/
+dist/
+build/
